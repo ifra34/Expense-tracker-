@@ -1,0 +1,13 @@
+expenses = []
+
+for i in range(3):
+    amount = float(input("Enter expense: "))
+    expenses.append(amount)
+
+total = sum(expenses)
+
+print("\n------ Expense Report ------")
+print("Expenses:", expenses)
+print("Total Spent:", total)
+print("Average Expense:", total / len(expenses))
+print("----------------------------")
